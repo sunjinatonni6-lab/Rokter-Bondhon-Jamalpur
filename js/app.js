@@ -1,4 +1,5 @@
-import { auth, db, firebaseConfigured } from "./firebase.js";\nimport { lockBodyScroll, unlockBodyScroll } from "./overlay.js";
+import { auth, db, firebaseConfigured } from "./firebase.js";
+import { lockBodyScroll, unlockBodyScroll } from "./overlay.js";
 import { onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, sendPasswordResetEmail } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import { collection, doc, getDoc, getDocs, addDoc, setDoc, updateDoc, writeBatch, query, where, limit, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
