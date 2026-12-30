@@ -1,4 +1,5 @@
-import {auth,db,firebaseConfigured} from './firebase.js';\nimport {lockBodyScroll,unlockBodyScroll} from './overlay.js';
+import { auth, db, firebaseConfigured } from "./firebase.js";
+import { lockBodyScroll, unlockBodyScroll } from "./overlay.js";
 import {onAuthStateChanged,signInWithEmailAndPassword,signOut,sendPasswordResetEmail} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import {collection,doc,getDoc,getDocs,addDoc,setDoc,updateDoc,deleteDoc,writeBatch,query,orderBy,limit,where,serverTimestamp,getCountFromServer} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
