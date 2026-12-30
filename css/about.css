@@ -1,0 +1,61 @@
+/* Responsive About page committee directory */
+.about-intro{padding-bottom:46px}.about-intro .section-heading{margin-bottom:30px}
+.committee-section{padding:66px 0}.advisory-section{background:linear-gradient(180deg,#fffafa,#fff)}.current-section{background:#f8fafc}
+.committee-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}
+.committee-heading .section-heading{text-align:left;margin:0}.committee-heading h2{font-size:clamp(27px,3vw,36px);margin:8px 0}
+.committee-heading p{color:var(--muted);margin:0;line-height:1.7}.member-count{display:flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid #fecaca;border-radius:999px;background:#fff;color:var(--red);font-weight:700;white-space:nowrap}
+.member-count strong{font-size:20px}.member-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.member-card{min-width:0;overflow:hidden;background:#fff;border:1px solid #f0dede;border-radius:18px;box-shadow:0 8px 24px #2d14140e;transition:transform .25s,box-shadow .25s,border-color .25s;animation:member-in .45s both;animation-delay:calc(var(--card-index,0)*35ms)}
+.member-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px #7f1d1d21;border-color:#fecaca}
+.member-photo{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#fee2e2}.member-details{padding:16px 15px 18px}
+.member-role{display:inline-flex;max-width:100%;padding:5px 9px;margin-bottom:9px;border-radius:999px;background:#fff1f2;color:#b91c1c;font-size:12px;font-weight:700;line-height:1.4}
+.member-details h3{font-size:17px;line-height:1.45;margin:0 0 7px;overflow-wrap:anywhere}.member-details p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
+.committee-divider{width:70px;height:4px;background:var(--red);border-radius:8px;margin:15px 0 0}
+@keyframes member-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1100px){.member-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}}
+@media(max-width:850px){.member-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.committee-section{padding:54px 0}}
+@media(max-width:600px){.member-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.committee-heading{align-items:flex-start;flex-direction:column}.member-details{padding:13px 12px 15px}.member-details h3{font-size:15px}.member-details p{font-size:12px}.member-role{font-size:11px}.committee-section{padding:46px 0}}
+@media(max-width:360px){.member-grid{grid-template-columns:1fr}.member-card{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:stretch}.member-photo{height:100%;min-height:150px;aspect-ratio:auto}.member-details{align-self:center}}
+@media(prefers-reduced-motion:reduce){.member-card{animation:none;transition:none}.member-card:hover{transform:none}}
+
+
+/* Official Central Executive Committee 2025–2027 */
+.current-section{background:linear-gradient(180deg,#fffafa 0%,#f8fafc 100%)}
+.current-section .committee-heading{align-items:flex-end}
+.current-section .committee-heading h2{max-width:760px}
+.current-section .member-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.current-section .member-card{position:relative;border-color:#f1dada;border-radius:20px}
+.current-section .member-media{position:relative;background:#fee2e2;overflow:hidden}
+.current-section .member-photo{aspect-ratio:1.22;object-fit:cover}
+.current-section .member-serial{position:absolute;top:12px;left:12px;display:grid;place-items:center;min-width:38px;height:30px;padding:0 8px;border-radius:999px;background:#fff;color:#991b1b;font-size:12px;font-weight:800;box-shadow:0 3px 12px #7f1d1d22}
+.current-section .member-details{padding:16px;min-height:155px;display:flex;flex-direction:column;align-items:flex-start}
+.current-section .member-details h3{font-size:17px;line-height:1.5;margin:0 0 10px}
+.current-section .member-role{white-space:normal;border-radius:10px}
+.current-section .member-card--president,.current-section .member-card--general-secretary{border:2px solid #dc2626;box-shadow:0 12px 30px #b91c1c18}
+.current-section .member-card--president .member-role,.current-section .member-card--general-secretary .member-role{background:#dc2626;color:#fff}
+.leadership-label{font-size:11px;font-weight:800;color:#991b1b;margin:-3px 0 9px}
+.member-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:auto;width:100%}
+.member-phone{font-size:12px;color:#475569;text-decoration:none;overflow-wrap:anywhere}
+.member-call{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 11px;border-radius:10px;background:#dc2626;color:#fff;text-decoration:none;font-size:12px;font-weight:700;margin-left:auto}
+.member-call:hover{background:#991b1b;color:#fff}
+.member-call svg{width:14px;height:14px}
+.member-phone-pending{font-size:11px;color:#64748b;background:#f1f5f9;border-radius:8px;padding:6px 9px}
+@media(max-width:1100px){.current-section .member-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.current-section .member-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.current-section .member-details{padding:13px 12px;min-height:160px}.current-section .member-details h3{font-size:14px}.current-section .member-role{font-size:11px}.member-call{padding:7px 9px}}
+@media(max-width:390px){.current-section .member-grid{grid-template-columns:1fr}.current-section .member-card{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:stretch}.current-section .member-media{min-height:100%}.current-section .member-photo{height:100%;min-height:168px;aspect-ratio:auto}.current-section .member-details{min-height:168px;justify-content:center}.member-call{margin-left:0}}
+
+/* Clearly identify illustrative advisor portraits as demo imagery. */
+.demo-photo-note{display:inline-block;margin-top:8px;padding:5px 10px;border-radius:999px;background:#fff1f2;color:#9f1239;font-size:.82rem;font-weight:600;}
+
+@media (max-width: 600px) {
+  .about-intro, .committee-section { padding-inline: 0; }
+  .committee-heading { gap: 14px; }
+  .member-grid, .current-section .member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 360px) {
+  .member-grid, .current-section .member-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dc2626"><meta name="description" content="রক্তের বন্ধন জামালপুর — রক্তের অভাবে থেমে যাবে না কোনো প্রাণ।">
+<title>ক্যাম্পেইন | রক্তের বন্ধন জামালপুর</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css?v=20261230-1"><script src="https://unpkg.com/lucide@latest"></script></head>
+<body><div class="contact-strip"><span>📍 জামালপুর, বাংলাদেশ</span><a href="mailto:admin.rokterbondhonjamalpur@gmail.com">✉ admin.rokterbondhonjamalpur@gmail.com</a></div><header class="topbar">
+  <a class="brand" href="index.html"><img class="brand-logo" src="/img/logo.svg" alt="রক্তের বন্ধন জামালপুর লোগো"><span class="brand-name">রক্তের বন্ধন <small>জামালপুর</small></span></a>
+  <button class="mobile-menu" id="menuToggle" aria-label="মেনু"><i data-lucide="menu"></i></button>
+  <nav id="mainNav">
+    <a href="index.html">হোম</a><a href="about.html">আমাদের সম্পর্কে</a>
+    <a href="campaigns.html">ক্যাম্পেইন</a><a href="notices.html">নোটিশ</a>
+    <a href="contact.html">যোগাযোগ</a><a href="donors.html" class="nav-private">রক্তদাতা খুঁজুন</a>
+    <a href="team.html">ডেভেলপার টিম</a>
+    <button class="btn btn-light" id="languageToggle">EN</button>
+    <button class="btn btn-outline" id="loginNav">লগইন</button><button class="btn btn-primary" id="registerNav">নিবন্ধন</button>
+    <button class="btn btn-outline hidden" id="dashboardNav">ড্যাশবোর্ড</button><button class="btn btn-outline hidden" id="logoutNav">লগআউট</button>
+  </nav>
+</header><main><section class="section soft" id="campaigns"><div class="wrap"><div class="section-heading"><span class="eyebrow red">Together we can</span><h2>রক্তদান ক্যাম্পেইন</h2></div><div class="cards-grid" id="campaignList"><div class="empty">ক্যাম্পেইনের তথ্য লোড হচ্ছে…</div></div></div></section></main><footer><div class="wrap footer-inner"><div class="brand"><img class="brand-logo" src="/img/logo.svg" alt="রক্তের বন্ধন জামালপুর লোগো"><span class="brand-name">রক্তের বন্ধন <small>জামালপুর</small></span></div><p>রক্তের অভাবে থেমে যাবে না কোনো প্রাণ।</p><div><a href="about.html">আমাদের সম্পর্কে</a><a href="team.html">ডেভেলপার টিম</a><a href="privacy.html">গোপনীয়তা নীতি</a><a href="terms.html">শর্তাবলি</a></div><small>© 2026 Rokter Bondhon Jamalpur. All Rights Reserved.</small></div></footer>
+<div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="বন্ধ করুন">×</button><div id="modalContent"></div></section></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+window.addEventListener('error', function (event) {
+  console.error('[RoktoJP] JavaScript error:', event.error || event.message);
+  var toast = document.getElementById('toast');
+  if (toast) {
+    toast.textContent = 'ওয়েবসাইটের একটি স্ক্রিপ্ট লোড হয়নি। পেজটি রিফ্রেশ করুন; সমস্যা থাকলে Console দেখুন।';
+    toast.classList.add('show');
+  }
+});
+window.addEventListener('unhandledrejection', function (event) {
+  console.error('[RoktoJP] Unhandled promise rejection:', event.reason);
+  var toast = document.getElementById('toast');
+  if (toast) {
+    toast.textContent = 'একটি সংযোগজনিত সমস্যা হয়েছে। Firebase settings ও browser Console পরীক্ষা করুন।';
+    toast.classList.add('show');
+  }
+});
+</script>
+<script type="module" src="/js/app.js?v=20261228-cms1"></script></body></html>

@@ -1,0 +1,13 @@
+{
+  "name": "rokter-bondhon-jamalpur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A community blood donor and blood request platform for Jamalpur, Bangladesh.",
+  "scripts": {
+    "serve": "python -m http.server 8080",
+    "check:javascript": "node --check js/app.js && node --check js/about.js && node --check js/firebase.js && node --check js/admin.js",
+    "check:links": "node scripts/check-local-links.mjs",
+    "build": "npm run check:javascript && npm run check:links"
+  },
+  "dependencies": {}
+}
